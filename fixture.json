@@ -1,0 +1,109 @@
+{
+  "project": "CT-027",
+  "project_name": "Willow Annex fit-out",
+  "march": "2026-03",
+  "april": "2026-04",
+  "schedule": [
+    [
+      "03-100",
+      "Concrete",
+      220000,
+      450000
+    ],
+    [
+      "09-200",
+      "Drywall",
+      150000,
+      330000
+    ],
+    [
+      "26-050",
+      "Electrical",
+      100000,
+      250000
+    ]
+  ],
+  "documents": [
+    [
+      "2026-03",
+      "2026-03-05",
+      "Cinder Vale Concrete",
+      "CV-0042",
+      "03-100",
+      184025,
+      "Entry slab preparation"
+    ],
+    [
+      "2026-03",
+      "2026-03-12",
+      "Paperbirch Interiors",
+      "PI-0184",
+      "09-200",
+      126000,
+      "Level 1 gypsum board"
+    ],
+    [
+      "2026-03",
+      "2026-03-20",
+      "Lantern Grove Electric",
+      "LG-0731",
+      "26-050",
+      93000,
+      "Rough-in materials"
+    ],
+    [
+      "2026-04",
+      "2026-04-04",
+      "Cinder Vale Concrete",
+      "CV-0051",
+      "03-100",
+      230475,
+      "Entry slab pour and finish"
+    ],
+    [
+      "2026-04",
+      "2026-04-09",
+      "Paperbirch Interiors",
+      "PI-0191",
+      "09-200",
+      178550,
+      "Level 1 drywall installation"
+    ],
+    [
+      "2026-04",
+      "2026-04-11",
+      "Paperbirch Interiors",
+      "CM-0007",
+      "09-200",
+      -18550,
+      "Board return credit for PI-0184"
+    ],
+    [
+      "2026-04",
+      "2026-04-16",
+      "Lantern Grove Electric",
+      "LG-0758",
+      "26-050",
+      119000,
+      "Panel and conduit installation"
+    ],
+    [
+      "2026-04",
+      "2026-03-12",
+      "Paperbirch Interiors",
+      "PI-0184",
+      "09-200",
+      126000,
+      "Level 1 gypsum board"
+    ],
+    [
+      "2026-04",
+      "2026-04-23",
+      "Lantern Grove Electric",
+      "LG-0764",
+      "",
+      42500,
+      "Lighting trim with no cost code"
+    ]
+  ]
+}

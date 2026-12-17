@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "path": "README.md",
+      "sha256": "21f937b3a639aeb4e067df877d5551ff8a8901b822910d1c59edaa2d85b6e3f1"
+    },
+    {
+      "path": "fixture.json",
+      "sha256": "19e3d87d99465851be1f1a42fb2cb89a61f75057b1171d8688328c445dae9abb"
+    },
+    {
+      "path": "make_sources.py",
+      "sha256": "63cb6a6b2a4ff8a5f071c68ca58772c76af5616945dabd1c528692a5c5264d7e"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "e70384f8de5cebee1f593b46afdfce86e778f495f3ba67a8cde0bf92e59fa412"
+    },
+    {
+      "path": "build_draw.mjs",
+      "sha256": "8380cff3b4a6f724e3bd522c59a6f6687c0467c245fb946cb7bbcce98922075f"
+    },
+    {
+      "path": "make_visual.py",
+      "sha256": "82e7d10c44d03a923535e26582c2b84f84f78e5ad4beec24be1e4af7deb0dbe5"
+    },
+    {
+      "path": "outputs/construction-draw/willow-annex-draw.xlsx",
+      "sha256": "803ea63880dc8d476ac79dded9a88f7ed6e8df24c5cdb6dab698780cb5b6aceb"
+    },
+    {
+      "path": "outputs/construction-draw/draw-summary.png",
+      "sha256": "80d797e9268cf87056516354ffdfff285b432d1f51ff75a9ee49edaa52248d70"
+    },
+    {
+      "path": "evidence/verification.json",
+      "sha256": "4ca0a00510cd74bd9bfd7816a25260d2ff2a95e1a9794491c1acefc68f7974c1"
+    },
+    {
+      "path": "output/pdf/invoice-packet.pdf",
+      "sha256": "63a48a4e60c5cd08f70cdfa07cf9da2ff3123cf6a76b54160bf4a759953cd19a"
+    },
+    {
+      "path": "output/pdf/approved-schedule.pdf",
+      "sha256": "f203fdcca36342ab52ed4d8d69f62303b4af3324a902197faae86d1f9ba8d4d7"
+    }
+  ],
+  "pdfRegeneration": "byte-identical",
+  "runtime": {
+    "reimport": "pass",
+    "missingApproval": "held for review",
+    "exactCeiling": "within limits",
+    "blankChargeCode": "held",
+    "wildcardChargeCode": "held",
+    "wildcardSourceCode": "held",
+    "wildcardInvoiceId": "literal",
+    "offsettingLineErrors": "detected",
+    "equalTotalSwap": "detected",
+    "aprilDraw": 5094.75,
+    "totalDraw": 9125
+  },
+  "formulaScan": {
+    "kind": "notice",
+    "message": "Cell search matched 0 entries."
+  },
+  "desktopExcel": "not exercised",
+  "literalEqualityControl": {
+    "inputCell": "Allocation!C10",
+    "inputValue": "03-*",
+    "dispositionCell": "Allocation!F10",
+    "disposition": "Invalid charge code",
+    "pageDrawCell": "Allocation!H10",
+    "pageDrawCents": 0,
+    "aprilDrawCell": "Draw!E8",
+    "aprilDrawCents": 279000,
+    "scope": [
+      "source codes",
+      "proposed codes",
+      "duplicate keys",
+      "period totals",
+      "cost-code totals"
+    ]
+  }
+}

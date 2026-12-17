@@ -1,0 +1,54 @@
+{
+  "clean": {
+    "status": "pass",
+    "document_pages": 9,
+    "periods_cents": {
+      "2026-03": {
+        "received": 403025,
+        "held": 0,
+        "draw": 403025,
+        "pages": 3
+      },
+      "2026-04": {
+        "received": 677975,
+        "held": 168500,
+        "draw": 509475,
+        "pages": 6
+      }
+    },
+    "total_draw_cents": 912500,
+    "mismatched_pages": [],
+    "april_code_deltas_cents": {},
+    "over_limit_codes": []
+  },
+  "swapped": {
+    "status": "detected corruption",
+    "document_pages": 9,
+    "periods_cents": {
+      "2026-03": {
+        "received": 403025,
+        "held": 0,
+        "draw": 403025,
+        "pages": 3
+      },
+      "2026-04": {
+        "received": 677975,
+        "held": 168500,
+        "draw": 509475,
+        "pages": 6
+      }
+    },
+    "total_draw_cents": 912500,
+    "mismatched_pages": [
+      4,
+      7
+    ],
+    "april_code_deltas_cents": {
+      "03-100": -111475,
+      "26-050": 111475
+    },
+    "over_limit_codes": [
+      "26-050"
+    ]
+  }
+}
